@@ -4,6 +4,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "echo Static HTML application ready"
+    "build": "mkdir -p dist && cp index.html dist/index.html"
   }
 }
